@@ -6,6 +6,9 @@
 </p>
 
 ![Redirected Walking Simulator](cover.svg)
+![Demo](/demo.gif)
+
+“Redirected Walking”, Eurographics 2001
 仮想空間と物理空間の移動経路を並べて表示する、Unity製のPC向けシミュレーターです。キーボードとマウスで仮想の森の小道をまっすぐ進むと、曲率の設定に応じて、物理空間での軌跡が弧を描きます。どちらの空間での移動もUnity上で計算するため、ヘッドマウントディスプレイ（HMD）がなくても利用できます。
 
 画面構成

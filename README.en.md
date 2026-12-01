@@ -4,8 +4,11 @@
   <img src="https://img.shields.io/badge/-Unity-000000?style=flat-square&amp;logo=unity&amp;logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/C%23-239120?style=flat&amp;logo=unity&amp;logoColor=white" alt="C#">
 </p>
-![Redirected Walking Simulator](cover.svg)
 
+![Redirected Walking Simulator](cover.svg)
+![Demo](/demo.gif)
+
+“Redirected Walking”, Eurographics 2001
 A Unity desktop simulator that shows how movement in a virtual world maps to movement in a physical room. Use the keyboard and mouse to move straight down a virtual forest path. Depending on the curvature setting, the corresponding trail in the room follows an arc. Unity simulates movement in both spaces, so you can run the simulator without a headset.
 Interface
 View	What it shows

@@ -8,7 +8,9 @@
 </p>
 
 ![직선 가상 경로와 곡선 물리 경로를 그린 Redirected Walking 배너](cover.svg)
+![Demo](/demo.gif)
 
+“Redirected Walking”, Eurographics 2001
 가상공간과 물리 공간의 이동 경로를 함께 보여 주는 Unity 기반 PC 시뮬레이터입니다. 키보드와 마우스로 가상의 숲길을 따라 직진하면, 곡률 설정에 따라 물리 공간에서는 이동 경로가 곡선으로 나타납니다. 두 공간의 이동을 모두 Unity에서 계산하므로 HMD 없이 실행할 수 있습니다.
 
 ## 화면 구성
