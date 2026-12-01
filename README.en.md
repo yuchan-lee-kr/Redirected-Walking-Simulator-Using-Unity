@@ -4,6 +4,8 @@
   <img src="https://img.shields.io/badge/-Unity-000000?style=flat-square&amp;logo=unity&amp;logoColor=white" alt="Unity">
   <img src="https://img.shields.io/badge/C%23-239120?style=flat&amp;logo=unity&amp;logoColor=white" alt="C#">
 </p>
+![Redirected Walking Simulator](cover.svg)
+
 A Unity desktop simulator that shows how movement in a virtual world maps to movement in a physical room. Use the keyboard and mouse to move straight down a virtual forest path. Depending on the curvature setting, the corresponding trail in the room follows an arc. Unity simulates movement in both spaces, so you can run the simulator without a headset.
 Interface
 View	What it shows
@@ -17,11 +19,14 @@ Features
 - Curvature Gain sets how many degrees the heading in the simulated room turns per metre of forward movement.
 - Translation Gain sets the ratio of virtual distance to physical distance.
 - A warning prompts the user to turn when approaching a wall.
+
 Development environment
 Unity 6 · C# · Universal Render Pipeline (URP) · Unity Input System
+
 Roadmap
 - Add support for head-mounted displays (HMDs).
 - Implement collision avoidance through steering techniques such as Steer-to-Center and potential fields, as well as reset techniques.
+
 External assets
 The forest scene uses textures from a separate Unity asset package. After cloning the repository, add the package to My Assets in the Unity Asset Store. Then open My Assets in Unity Package Manager to download and import it. Keep the default import path, Assets/TerrainDemoScene_URP/.
 
