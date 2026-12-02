@@ -6,10 +6,11 @@
 </p>
 
 ![Redirected Walking Simulator](cover.svg)
-![Demo](/demo.gif)
 
 “Redirected Walking”, Eurographics 2001
 A Unity desktop simulator that shows how movement in a virtual world maps to movement in a physical room. Use the keyboard and mouse to move straight down a virtual forest path. Depending on the curvature setting, the corresponding trail in the room follows an arc. Unity simulates movement in both spaces, so you can run the simulator without a headset.
+![Demo](demo.gif)
+
 Interface
 View	What it shows
 Left	A first-person view of the forest path
